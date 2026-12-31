@@ -1,0 +1,11 @@
+{
+  "name": "WORLD DOMINION",
+  "short_name": "World Dominion",
+  "description": "Juego de estrategia mundial",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#08131e",
+  "theme_color": "#102333"
+}
