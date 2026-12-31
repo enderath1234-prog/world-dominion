@@ -37,7 +37,11 @@ main{margin-left:84px;max-width:1200px}
 body.compact .panel{padding:9px}body.compact .card{padding:9px}body.reduce-motion *,body.reduce-motion *:before,body.reduce-motion *:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 @media(max-width:700px){main{margin:0;padding:9px;padding-bottom:92px;grid-template-columns:1fr}.sideNav{left:8px;right:8px;top:auto;bottom:8px;transform:none;width:auto;flex-direction:row;justify-content:space-around;padding:6px;gap:4px;border-radius:16px}.sideNav button{flex:1;min-width:0;min-height:55px;font-size:9px}.sideNav button .navIcon{font-size:19px}header{padding-left:12px;padding-right:12px}.brand{font-size:15px}}
 @media(min-width:701px) and (max-width:900px){main{grid-template-columns:1fr}.sideNav{left:6px;width:58px}main{margin-left:72px}}
-</style></head><body>
+</style>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#071b29">
+<script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(() => {})); }</script>
+</head><body>
 <header><div class="brand">🌐 WORLD <span>DOMINION</span></div><div class="ver">VERSIÓN 1.3.12 • CÁMARA 3D EQUILIBRADA</div></header>
 <nav class="sideNav" aria-label="Menú principal">
 <button type="button" data-main-nav="combat"><span class="navIcon">⚔️</span><span>Combate</span></button>

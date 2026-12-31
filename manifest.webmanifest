@@ -1,14 +1,26 @@
 {
-  "background_color": "#08131f",
-  "dir": "ltr",
-  "display": "standalone",
+  "id": "./",
   "name": "WORLD DOMINION",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "Dominion",
-  "start_url": "/",
-  "theme_color": "hsl(178, 79%, 46%)",
-  "description": "Juego de estrategia mundial 3D con territorios, ejércitos, flotas y aviación.",
-  "id": " /world-dominion/",
-  "lang": "en"
+  "short_name": "World Dominion",
+  "description": "Juego de estrategia WORLD DOMINION",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#071b29",
+  "theme_color": "#071b29",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
 }
